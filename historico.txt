@@ -1,0 +1,10 @@
+[27/11/2025 17:36:05] Felipe reservou a vaga 3
+[27/11/2025 17:40:30] Felipe cancelou a vaga 5
+[27/11/2025 17:40:32] Felipe cancelou a vaga 6
+[27/11/2025 17:40:42] Felipe cancelou a vaga 10
+[27/11/2025 17:40:42] Felipe cancelou a vaga 9
+[27/11/2025 17:40:43] Felipe cancelou a vaga 8
+[27/11/2025 17:40:43] Felipe cancelou a vaga 7
+[27/11/2025 17:40:46] Felipe reservou a vaga 1
+[27/11/2025 17:40:53] Pedro cancelou a vaga 2
+[27/11/2025 17:40:55] Pedro reservou a vaga 3

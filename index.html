@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Reserva de Vagas</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div id="login-screen">
+        <div class="card">
+            <h2>Entrar no Sistema</h2>
+            <p>Insira seu nome para reservar uma vaga</p>
+            <input type="text" id="username" placeholder="Seu nome completo" autocomplete="off" />
+            <button onclick="fazerLogin()">Entrar</button>
+        </div>
+    </div>
+
+    <div id="app-screen" class="hidden">
+        <header>
+            <h3>Quadro de Vagas</h3>
+            <div class="user-info">
+                Usuário: <strong id="display-name">...</strong>
+                <button onclick="sair()" class="btn-small">Sair</button>
+            </div>
+        </header>
+
+        <table>
+            <thead>
+                <tr>
+                    <th>Vaga</th>
+                    <th>Status</th>
+                    <th>Aluno</th>
+                    <th>Ação</th>
+                </tr>
+            </thead>
+            <tbody id="tabela-vagas">
+                <tr>
+                    <td colspan="4">Carregando vagas...</td>
+                </tr>
+            </tbody>
+        </table>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>
